@@ -1,7 +1,5 @@
 # Benny-G
 
-Welcome to the Benny-G wiki!
-
 Benny-G is also known as Ben Govett, and...
 
 ## Works as a...
