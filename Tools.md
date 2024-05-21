@@ -1,14 +1,18 @@
-### Do you reckon **I like tools**?
+### Do you reckon I like tools?
+
+The main workbench was my first project at the new house back in 2019. 
+
+I already had most of the hand tools you see on the board, although the **Ryobi tools** _(apart from a single cordless drill)_ were added in the years since.
 
 ![Workshop - I like tools](https://github.com/Benny-G/Benny-G/assets/9761628/45c19e9f-9fb1-4803-962f-d31a6da6009b)
 
-### It's a workshop, not a garage...
+### It's a workshop, not a garage.
 
 That's right, **WORKSHOP, not GARAGE**. 
 
 - Has a "garage door", but only to get a car in there while I'm working on it. :-)
-- Doubles as an **inverted hangar**. RC Planes park on the ceiling ALL the time.
-- Sometimes I like to "work" on my **table tennis** too...
+- Doubles as an **inverted hangar**. RC Planes park on the ceiling ALL over the place.
+- Helps me "work" on my **table tennis** too...
 
 #### Looking towards the work benches
 
